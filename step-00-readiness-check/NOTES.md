@@ -25,7 +25,7 @@ Node is above the 24.22.1 minimum, so the MCP Inspector will start.
 
 | Check | Passed? | What I read |
 |---|---|---|
-| 1. Git and GitHub | Almost | Checked the fork, clone and remotes by hand. Read this file before saving it. Commit, tag and push still to do in GitHub Desktop. |
+| 1. Git and GitHub | Yes | Checked the fork, clone and remotes by hand. Committed, tagged and pushed in GitHub Desktop. |
 | 2. The terminal | Yes | All four versions printed. Set a variable and read it back, then checked it in a new window. |
 | 3. Reading TypeScript | Yes | Read the `checkStock` example and answered the three questions. |
 | 4. HTTP, JSON and APIs | Yes | Ran `curl.exe -i` on the repo URL. GitHub rate limited me, so I read a 403 instead of a 200. |
@@ -35,9 +35,9 @@ Node is above the 24.22.1 minimum, so the MCP Inspector will start.
 
 ### 1. Git and GitHub
 
-The fork exists and the clone is on `main`. `origin` points to my fork, `upstream` to `panaversity`, and both remote branches match my local `main`. I went through this file line by line before saving it: it is a new file holding my results, nothing else changed.
+The fork exists and the clone is on `main`. `origin` points to my fork, `upstream` to `panaversity`, and both remote branches match my local `main`. I went through this file line by line before saving it: it is a new file holding my results. The same commit also adds my `opencode.json` agent permission file, which is mine, not the bootcamp's.
 
-The commit, the `step-00-done` tag and the push are the last part of this check, and they happen in GitHub Desktop. I keep `git commit` and `git push` blocked for the agent, so this bit is mine to click.
+The commit, the tag and the push were the last part of this check, and I did them in GitHub Desktop. I keep `git commit` and `git push` blocked for the agent, so this bit stays mine to click. The notes commit is `bcef0aa`, and it is pushed. The tag is `step-01-done`, on the step 01 commit.
 
 ### 2. The terminal
 
